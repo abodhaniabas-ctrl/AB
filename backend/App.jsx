@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import './index.css';
 
-const API_URL = 'http://localhost:3000/api/todos';
+const API_URL = '/api/todos';
 
 function App() {
     const [todos, setTodos] = useState([]);
